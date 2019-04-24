@@ -1,4 +1,4 @@
-Javascript React frontend:
+Javascript React frontend:\
 Testing - Cypress
 UI design and icons - Material UI, Bootstrap
 Api calls - Axios
